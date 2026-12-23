@@ -1,0 +1,14 @@
+{
+  "name": "boo-bucks",
+  "private": true,
+  "scripts": {
+    "start": "bun server.ts",
+    "deploy": "wrangler deploy",
+    "sim": "node e2e/sim.mjs",
+    "play": "node e2e/play.mjs",
+    "check": "node e2e/sim.mjs && node e2e/play.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
